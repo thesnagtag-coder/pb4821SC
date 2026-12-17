@@ -198,11 +198,11 @@ body[data-mode="dark"] .reveal .rk{color:var(--teal)}
     <div class="hook">
       <span class="hook-badge">🤰 For pregnancy, postpartum, twins, or a new pet + baby household</span>
       <h1>Some situations aren't about <em>age</em> - they're about right <em>now.</em></h1>
-      <p class="lede">Real checks pulled from The Snag Tag's own SafeLife Situations systems. No signup, no fear-mongering &mdash; just a fast, honest look at where you are today.</p>
+      <p class="lede">Real checks pulled from The Snag Tag's own SafeLife Situations systems. No signup, no fear-mongering - just a fast, honest look at where you are today.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">4</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~4</div><div class="t">minutes</div></div>
-        <div class="hook-fact"><div class="n">$0</div><div class="t">to start</div></div>
+        <div class="hook-fact"><div class="n">Free</div><div class="t">to start</div></div>
       </div>
       <button class="btn btn-primary" id="startBtn" type="button">Start the Check &rarr;</button>
       <div class="hint-row">Free. No account. Your answers stay on this device.</div>
@@ -228,7 +228,7 @@ body[data-mode="dark"] .reveal .rk{color:var(--teal)}
       <h2 id="chkTitle"></h2>
       <p class="prompt" id="chkPrompt"></p>
       <div class="opts" id="chkOpts"></div>
-      <p class="change-hint">Pick either one &mdash; you can change your answer any time before you move on.</p>
+      <p class="change-hint">Pick either one - you can change your answer any time before you move on.</p>
       <div class="reveal" id="chkReveal">
         <div class="rk" id="revealKicker">Here's what actually matters</div>
         <p id="revealWhy"></p>
@@ -265,13 +265,13 @@ body[data-mode="dark"] .reveal .rk{color:var(--teal)}
       <h3 id="bridgeHeadline">You found the gaps. Here's what closes them.</h3>
       <p id="bridgeBody"></p>
       <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Get the PRO system &rarr;</a>
-      <div class="soon-note" id="proSoonNote">This module is being finalised for Gumroad &mdash; check back shortly.</div>
-      <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <div class="soon-note" id="proSoonNote">This module is being finalised for Gumroad - check back shortly.</div>
+      <div class="note">One-time purchase. Any device, no subscription.</div>
     </div>
 
     <div class="restart-row"><button id="restartBtn" type="button">&#8634; Start the check again</button></div>
 
-    <div class="disclaimer">This is educational general safety guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional &mdash; not medical advice. Always use your own judgement and consult your midwife, doctor, health visitor, or veterinarian for concerns specific to your situation.</div>
+    <div class="disclaimer">This is educational general safety guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional - not medical advice. Always use your own judgement and consult your midwife, doctor, health visitor, or veterinarian for concerns specific to your situation.</div>
   </section>
 
 </main>
@@ -317,7 +317,7 @@ const PRODUCTS = {
         "prompt":"Most tears and episiotomies heal well within weeks with <strong>simple, consistent care</strong> - the area is warm, moist, and close to two body-waste routes, so hygiene genuinely matters.",
         "yes":"Yes, every day", "no":"Inconsistently",
         "why":"Most perineal tears and episiotomies heal well within a few weeks with simple, consistent care.",
-        "how":"Rinse the area with warm water after using the toilet, pat - never rub - dry, and change sanitary pads every 3–4 hours. Sit on a soft cushion if needed and keep the area exposed to air for short periods each day.",
+        "how":"Rinse the area with warm water after using the toilet, pat - never rub - dry, and change sanitary pads every 3-4 hours. Sit on a soft cushion if needed and keep the area exposed to air for short periods each day.",
         "src":"Source: SafeLife Postpartum PRO, PP01 - Perineal Care &amp; Healing" },
       { "zone":"Physical Recovery", "verb":"Go check", "title":"Have you started pelvic floor exercises yet?",
         "prompt":"Pregnancy and birth stretch and weaken pelvic floor muscles - targeted exercises can typically begin <strong>within days</strong> of birth.",
@@ -529,7 +529,7 @@ function renderResult(){
   const flagWrap = document.getElementById('findingsFlag');
   const safeWrap = document.getElementById('findingsSafe');
   flagWrap.innerHTML = ''; safeWrap.innerHTML = '';
-  if(flagCount===0){ flagWrap.innerHTML = '<p style="font-size:14px;color:var(--ink-soft);font-family:Inter,sans-serif">Nothing flagged today &mdash; see the sorted list below.</p>'; }
+  if(flagCount===0){ flagWrap.innerHTML = '<p style="font-size:14px;color:var(--ink-soft);font-family:Inter,sans-serif">Nothing flagged today - see the sorted list below.</p>'; }
   CHECKS.forEach((c,i)=>{
     const isSafe = state.answers[i]===true;
     const div = document.createElement('div');
